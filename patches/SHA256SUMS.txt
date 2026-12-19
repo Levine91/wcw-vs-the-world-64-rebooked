@@ -1,8 +1,8 @@
-05c6884f066f296901f5d43dc73f35ada220bc43ac0bd51b0350980d9966fac4  WCW-vs-the-World-64-Rebooked-From-Original-All-Unlocked.bps
-511946a34feeba4aba715859b68880143a1f2755626a2240ae3d348f66662c8d  WCW-vs-the-World-64-Rebooked-From-Original-All-Unlocked.xdelta
-d701fbaeea88fa98e4909324f076f331086a6f8d457d4bde1acc286006243b40  WCW-vs-the-World-64-Rebooked-From-Original-Normal-Progression.bps
-333361f413d9ac1b311b40c285a11eac0233870b6b0cb56c14620503d24a293b  WCW-vs-the-World-64-Rebooked-From-Original-Normal-Progression.xdelta
-394925b56030920665b382d8770c672b9fad86d40dd48be251359355f7f5a747  WCW-vs-the-World-64-Rebooked-From-v1.1-All-Unlocked.bps
-b68d1ca919a7aff8629c899f4e4f246182801d65f08db611903b27ce9d77ccb2  WCW-vs-the-World-64-Rebooked-From-v1.1-All-Unlocked.xdelta
-6ee15c2e8fba652130530b2338ea6a88d1a68071d4031f820b178ee13c4329b9  WCW-vs-the-World-64-Rebooked-From-v1.1-Normal-Progression.bps
-37262da2416dff242cc7c0ba46395ee47f0b6a31bb2b6b9951bfbbd5694efe69  WCW-vs-the-World-64-Rebooked-From-v1.1-Normal-Progression.xdelta
+76e4c9308e7f85a5242dc825d536cd905b364e622317328a0449b1c6b26cff12  WCW-vs-the-World-64-Rebooked-From-Original-All-Unlocked.bps
+9ef79580cbb8a10464910089fa6b93e29effea8669e28b55bf923ea8375d9b56  WCW-vs-the-World-64-Rebooked-From-Original-All-Unlocked.xdelta
+7c6f6174a6520f5d8b89cb362e3d13b5388caa08c9279d6cd1acfd6e27d2d52b  WCW-vs-the-World-64-Rebooked-From-Original-Normal-Progression.bps
+c986e7a096743602700ce118e60669c44ca647405d7e05a96fe9f6c0987bd32e  WCW-vs-the-World-64-Rebooked-From-Original-Normal-Progression.xdelta
+e594296ef8d0499142154e5d3bd3a582fb12b1fdfe05d87144811fca9aace5fa  WCW-vs-the-World-64-Rebooked-From-v1.1-All-Unlocked.bps
+7daff3dab6a0c0848084a4c0a957110703a7cdb5d1fd08c28efbd81091ac8661  WCW-vs-the-World-64-Rebooked-From-v1.1-All-Unlocked.xdelta
+46d5b9d112297c6374d3b34cf30007d4832ead93e73c5fade8d0418ada1a7683  WCW-vs-the-World-64-Rebooked-From-v1.1-Normal-Progression.bps
+0e096b77d55e283bb419f24caad88c9c6c6488bf58fc3db9dc544af18937df2e  WCW-vs-the-World-64-Rebooked-From-v1.1-Normal-Progression.xdelta

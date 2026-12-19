@@ -5,6 +5,16 @@
   <img src="screenshots/choke-slam.png" alt="The Giant lifting his opponent for a Choke Slam" width="32%">
   <img src="screenshots/andre-vs-taue.png" alt="André the Giant versus Akira Taue in Exhibition" width="32%">
 </p>
+<p>
+  <img src="screenshots/giant-attires.png" alt="Front and back views of The Giant’s black and blue singlets" width="32%">
+  <img src="screenshots/belt-name.png" alt="Naming the WCW World Television championship belt" width="32%">
+  <img src="screenshots/select-mode.png" alt="Select Mode with Options below Double Title Match" width="32%">
+</p>
+<p>
+  <img src="screenshots/lock-up.png" alt="Two wrestlers in a strong grapple lock-up" width="32%">
+  <img src="screenshots/giant-taunt.png" alt="The Giant raising his hand to taunt Jushin Liger" width="32%">
+  <img src="screenshots/crouch-guard.png" alt="Jushin Liger in crouch guard facing Sting" width="32%">
+</p>
 
 **Rebooked** is a fan-made ROM hack by [@Levine91](https://github.com/Levine91) for the Nintendo 64 port of *WCW vs. the World*. Lock up before choosing a move, wait on the top rope for the right moment to dive, or put two championships on the line in one match.
 
