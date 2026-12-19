@@ -1,0 +1,20 @@
+# Only include the release files, guides and modding scripts.
+*
+!/.gitignore
+!/.gitattributes
+!/*.md
+!/patches/
+!/patches/*.bps
+!/patches/*.xdelta
+!/patches/SHA256SUMS.txt
+!/screenshots/
+!/screenshots/*.png
+!/docs/
+!/docs/*.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.md
+!/tools/
+!/tools/*.py
+!/tools/README.md
+!/tools/requirements.txt
