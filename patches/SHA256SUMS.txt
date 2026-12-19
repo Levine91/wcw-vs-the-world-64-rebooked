@@ -1,0 +1,8 @@
+05c6884f066f296901f5d43dc73f35ada220bc43ac0bd51b0350980d9966fac4  WCW-vs-the-World-64-Rebooked-From-Original-All-Unlocked.bps
+511946a34feeba4aba715859b68880143a1f2755626a2240ae3d348f66662c8d  WCW-vs-the-World-64-Rebooked-From-Original-All-Unlocked.xdelta
+d701fbaeea88fa98e4909324f076f331086a6f8d457d4bde1acc286006243b40  WCW-vs-the-World-64-Rebooked-From-Original-Normal-Progression.bps
+333361f413d9ac1b311b40c285a11eac0233870b6b0cb56c14620503d24a293b  WCW-vs-the-World-64-Rebooked-From-Original-Normal-Progression.xdelta
+394925b56030920665b382d8770c672b9fad86d40dd48be251359355f7f5a747  WCW-vs-the-World-64-Rebooked-From-v1.1-All-Unlocked.bps
+b68d1ca919a7aff8629c899f4e4f246182801d65f08db611903b27ce9d77ccb2  WCW-vs-the-World-64-Rebooked-From-v1.1-All-Unlocked.xdelta
+6ee15c2e8fba652130530b2338ea6a88d1a68071d4031f820b178ee13c4329b9  WCW-vs-the-World-64-Rebooked-From-v1.1-Normal-Progression.bps
+37262da2416dff242cc7c0ba46395ee47f0b6a31bb2b6b9951bfbbd5694efe69  WCW-vs-the-World-64-Rebooked-From-v1.1-Normal-Progression.xdelta
