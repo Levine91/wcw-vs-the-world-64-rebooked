@@ -157,7 +157,7 @@ See the [player guide](docs/PLAYERS.md) for more on grapples, crouch guard, turn
 
 Rebooked builds on *WCW vs. the World 64*. The roster and animation changes draw from *Virtual Pro Wrestling* on PlayStation, *Virtual Pro Wrestling 64* and *WCW vs. nWo: World Tour*. This is an unofficial fan project.
 
-Tested in Gopher64. If something goes wrong, open a bug report with the edition, emulator or hardware, wrestlers, attires and steps to reproduce it. Please leave ROMs and save files out of reports.
+Tested in Ares, Gopher64, and Real Hardware. If something goes wrong, open a bug report with the edition, emulator or hardware, wrestlers, attires and steps to reproduce it. Please leave ROMs and save files out of reports.
 
 ## Modding tools
 
