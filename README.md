@@ -1,7 +1,5 @@
 # WCW vs. the World 64: Rebooked
 
-**64 bits. 65 wrestlers. One more Giant.**
-
 <p>
   <img src="screenshots/roster.png" alt="Tiger Mask and André the Giant on the expanded roster" width="32%">
   <img src="screenshots/choke-slam.png" alt="The Giant lifting his opponent for a Choke Slam" width="32%">
@@ -31,13 +29,6 @@ Check the CRC32 of your unmodified N64 port and choose **one patch** from the ma
 4. Check the [output checksum](docs/CHECKSUMS.md), then start the new ROM. If prompted for a save type, choose **256 Kbit SRAM**.
 
 **Both source versions produce the same 64 MiB Rebooked ROM for a given edition.** The `From-v1.1` patches accept v1.1 as input. To change editions or update, start again with a clean source. Never stack patches. Back up existing saves.
-
-## Try these in Exhibition
-
-- **Find Vader.** Highlight YAMAZAKI and press **Up**. Select Vader with **A** or press **Start** for his alternate attire.
-- **Catch a runner.** Tap **A** as an opponent comes off the ropes. Against a stationary opponent, **A** starts a lock-up instead.
-- **Hit The Giant’s Choke Slam.** When Spirit flashes, tap **A** to lock up, then flick the analog stick from center.
-- **Unlock André.** In Normal Progression, clear both Super Junior and Super Heavy League Challenges. On the roster, press **Up** from GIANT.
 
 ## ENHANCEMENTS
 
